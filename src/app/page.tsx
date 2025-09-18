@@ -1,7 +1,7 @@
 "use client"
 
 import Header from '@/components/Header'
-import { Button, FormControl, InputLabel, MenuItem, Paper, Select, TextField, Typography } from '@mui/material'
+import { Button, FormControl, InputLabel, MenuItem, Paper, Select, SelectChangeEvent, TextField, Typography } from '@mui/material'
 import React, { useState } from 'react'
 import { UZ_REGIONS } from './store/location-data'
 
@@ -9,11 +9,11 @@ function Home() {
   const [region, setRegion] = useState<string>('')
   const [district, setDistrict] = useState<string>('')
 
-  const handleChange = (event: any) => {
+  const handleChange = (event: SelectChangeEvent) => {
     setRegion(event.target.value)
   }
 
-  const handleDistrictChange = (event: any) => {
+  const handleDistrictChange = (event: SelectChangeEvent) => {
     setDistrict(event.target.value)
   }
 
